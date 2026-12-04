@@ -598,3 +598,30 @@
 {"type": "validation", "ts": 1796245334, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "baad619ff2a7"}
 {"type": "validation", "ts": 1796248930, "pair": "trxidr", "reason": "harga/volume nol pada candle terakhir; ada candle hilang / nol di jendela indikator 200 bar", "call_id": "13a75316b697"}
 {"type": "validation", "ts": 1796252534, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "937625e9e0f1"}
+{"type": "validation", "ts": 1796256132, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "f1e020b810f1"}
+{"type": "validation", "ts": 1796259734, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "c3f9e58f924c"}
+{"type": "validation", "ts": 1796263331, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "dfbafcd83a81"}
+{"type": "validation", "ts": 1796266933, "pair": "trxidr", "reason": "harga/volume nol pada candle terakhir; ada candle hilang / nol di jendela indikator 200 bar", "call_id": "b5a04eab7ba6"}
+{"type": "validation", "ts": 1796270532, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "8fa93519d23c"}
+{"type": "validation", "ts": 1796274132, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "3447347966bf"}
+{"type": "validation", "ts": 1796277734, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "805c72717d5c"}
+{"type": "validation", "ts": 1796281333, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "e7cb992b069b"}
+{"type": "validation", "ts": 1796284932, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "c8822e51f98b"}
+{"type": "validation", "ts": 1796288536, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "d0b57d841d93"}
+{"type": "validation", "ts": 1796292131, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "c773fd470892"}
+{"type": "validation", "ts": 1796295733, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "6e1384e76392"}
+{"type": "validation", "ts": 1796299333, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "53c0141dd098"}
+{"type": "validation", "ts": 1796302930, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "fb7f9ec56b53"}
+{"type": "validation", "ts": 1796306532, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "c7995ebda3e8"}
+{"type": "validation", "ts": 1796310132, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "2538ffcf6070"}
+{"type": "validation", "ts": 1796313734, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "b274319755c2"}
+{"type": "validation", "ts": 1796317330, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "86a1fa0f6c9a"}
+{"type": "validation", "ts": 1796320935, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "504b2145a621"}
+{"type": "validation", "ts": 1796324533, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "25118d439bae"}
+{"type": "validation", "ts": 1796328133, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "bd8a6d490e5a"}
+{"type": "validation", "ts": 1796331732, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "41148e938e66"}
+{"type": "validation", "ts": 1796335333, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "3fea96c1c9ea"}
+{"type": "validation", "ts": 1796338932, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "e8010dfa4f33"}
+{"type": "validation", "ts": 1796342532, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "a0abab82bb4d"}
+{"type": "validation", "ts": 1796346133, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "b556fd4c737e"}
+{"type": "validation", "ts": 1796349733, "pair": "trxidr", "reason": "ada candle hilang / nol di jendela indikator 200 bar", "call_id": "4314a3f26c0e"}
