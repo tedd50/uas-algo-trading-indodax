@@ -37,3 +37,4 @@
 {"type": "daily_equity", "day": "2026-12-15", "ts": 1797267872, "bar": 1797264000, "equity": 96573222.54689349, "cash": 96573222.54689349, "n_positions": 0, "call_id": "da471853f705"}
 {"type": "daily_equity", "day": "2026-12-16", "ts": 1797354137, "bar": 1797350400, "equity": 96573222.54689349, "cash": 96573222.54689349, "n_positions": 0, "call_id": "5bc0c0f7cd8f"}
 {"type": "daily_equity", "day": "2026-12-17", "ts": 1797440539, "bar": 1797436800, "equity": 96573222.54689349, "cash": 96573222.54689349, "n_positions": 0, "call_id": "b57a774d4f86"}
+{"type": "daily_equity", "day": "2026-12-18", "ts": 1797526938, "bar": 1797523200, "equity": 96573222.54689349, "cash": 96573222.54689349, "n_positions": 0, "call_id": "a8d15b5ffb9c"}
